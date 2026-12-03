@@ -28,6 +28,7 @@
       <a href="#registry">Registry</a>
       <a href="#story">Our Story</a>
       <a href="#faq">FAQ</a>
+      <a href="#rsvp">RSVP</a>
     </nav>
   </header>
 
@@ -160,7 +161,60 @@
       </div>
     </section>
 
-    <!-- 10. RSVP: version 2 -->
+    <!-- 10. RSVP -->
+    <section id="rsvp" class="section alt">
+      <h2 class="script">RSVP</h2>
+      <!-- TODO: RSVP deadline -->
+      <p class="label">Kindly respond by <span class="deadline">date to come</span></p>
+
+      <form id="rsvp-form" class="rsvp-form" novalidate>
+        <div class="rsvp-card">
+          <label for="rsvp-name" class="label">Full name</label>
+          <input id="rsvp-name" name="full_name" type="text" autocomplete="name" maxlength="100" required>
+        </div>
+
+        <fieldset class="rsvp-card">
+          <legend>Will you be attending our wedding on August 21, 2027?</legend>
+          <div class="choices">
+            <label class="choice">
+              <input type="radio" name="attending" value="yes" required>
+              <span class="choice-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.6 4.5c2.1 0 3.6 1.2 4.4 2.6.8-1.4 2.3-2.6 4.4-2.6 3.6 0 5.7 3.8 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>
+              </span>
+              <span class="choice-text">Joyfully accepts</span>
+            </label>
+            <label class="choice">
+              <input type="radio" name="attending" value="no">
+              <span class="choice-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+              </span>
+              <span class="choice-text">Regretfully declines</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="rsvp-card">
+          <label for="rsvp-song" class="label">Song request <span class="optional">(optional)</span></label>
+          <input id="rsvp-song" name="song_request" type="text" maxlength="200" placeholder="What song will get you on the dance floor?">
+        </div>
+
+        <!-- Honeypot: hidden from people; bots that fill it in are rejected -->
+        <div class="hp" aria-hidden="true">
+          <label for="rsvp-website">Leave this empty</label>
+          <input id="rsvp-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <p class="plus-one">We've reserved a seat in your honor. Due to limited space, we're only able to accommodate the guests named on your invitation. Please RSVP individually for each guest. Thank you for understanding!</p>
+
+        <p class="rsvp-error" role="alert" hidden></p>
+        <button type="submit" class="button">Send RSVP</button>
+      </form>
+
+      <div class="rsvp-thanks" tabindex="-1" hidden>
+        <p class="script thanks-title">Thank you</p>
+        <p class="thanks-message"></p>
+      </div>
+    </section>
 
     <!-- 11. Closing -->
     <section class="closing">
@@ -172,6 +226,7 @@
 
   </main>
 
+  <script src="config.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

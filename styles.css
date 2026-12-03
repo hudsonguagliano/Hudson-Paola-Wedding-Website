@@ -279,6 +279,82 @@ address { font-style: italic; margin: 0.5em 0 1.5em; }
 .faq details[open] summary::after { content: "\2013"; }
 .faq details p { padding-bottom: 1rem; margin: 0; }
 
+/* RSVP */
+
+.rsvp-form, .rsvp-thanks { max-width: 480px; margin: 2rem auto 0; text-align: left; }
+
+.rsvp-card {
+  background: #fffdf8;
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(59, 42, 32, 0.08);
+  padding: 1.25rem 1.25rem 1.4rem;
+  margin: 0 0 1rem;
+  min-width: 0;
+}
+.rsvp-card .label { display: block; color: var(--gold); }
+.optional { text-transform: none; letter-spacing: 0; font-style: italic; color: var(--espresso-soft); }
+
+.rsvp-card input[type="text"] {
+  width: 100%;
+  font: inherit;
+  font-size: 1.15rem;  /* 16px+ keeps iPhone from zooming in */
+  color: var(--espresso);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid rgba(184, 148, 90, 0.6);
+  padding: 0.4rem 0;
+  border-radius: 0;
+}
+.rsvp-card input[type="text"]:focus { outline: none; border-bottom-color: var(--espresso); }
+.rsvp-card input::placeholder { color: #9aa8b2; }
+
+.rsvp-card legend {
+  float: left; width: 100%;  /* lets the legend sit inside the rounded card */
+  padding: 0;
+  text-align: center;
+  font-size: 1.2rem;
+  line-height: 1.4;
+  margin-bottom: 1rem;
+}
+.choices { clear: both; display: flex; justify-content: center; gap: 1rem; }
+
+.choice { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; cursor: pointer; width: 120px; text-align: center; }
+.choice input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.choice-icon {
+  width: 72px; height: 72px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: #e6ebef;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+.choice-icon svg { width: 34px; height: 34px; }
+.choice:first-child .choice-icon svg { fill: #93a5b1; }
+.choice:last-child .choice-icon svg { fill: none; stroke: #93a5b1; stroke-width: 2.2; stroke-linecap: round; }
+.choice-text {
+  font-style: normal; text-transform: uppercase; letter-spacing: 0.15em;
+  font-size: 0.68rem; color: #7d8f9b;
+}
+
+.choice input:checked + .choice-icon { background: var(--espresso); transform: scale(1.06); }
+.choice:first-child input:checked + .choice-icon svg { fill: var(--gold); }
+.choice:last-child input:checked + .choice-icon svg { stroke: var(--cream); }
+.choice input:checked ~ .choice-text { color: var(--espresso); }
+.choice input:focus-visible + .choice-icon { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+.plus-one { text-align: center; font-size: 1.05rem; color: var(--espresso-soft); margin: 1.25rem 0; }
+
+.rsvp-error { text-align: center; color: #9b3b2e; font-size: 1.05rem; }
+
+.rsvp-form .button { display: block; width: 100%; cursor: pointer; font-family: var(--serif); }
+.rsvp-form .button:disabled { opacity: 0.6; cursor: wait; }
+
+.rsvp-thanks { text-align: center; }
+.rsvp-thanks:focus { outline: none; }
+.thanks-title { font-size: 3rem; }
+
 /* Closing */
 
 .closing {

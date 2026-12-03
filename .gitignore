@@ -1,0 +1,4 @@
+# Never commit RSVP exports or secrets
+*.csv
+.env*
+.DS_Store
