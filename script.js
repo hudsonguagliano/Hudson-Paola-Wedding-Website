@@ -22,9 +22,8 @@
     if (e.key === "Escape") setOpen(false);
   });
 
-  // Countdown to August 21, 2027 (Pacific time).
-  // TODO: change the time to the ceremony start once it's set.
-  var weddingDay = new Date("2027-08-21T00:00:00-07:00").getTime();
+  // Countdown to the ceremony: August 21, 2027 at 4:00 PM Pacific.
+  var weddingDay = new Date("2027-08-21T16:00:00-07:00").getTime();
   var grid = document.getElementById("countdown");
   var done = document.querySelector(".countdown-done");
   var cells = {
