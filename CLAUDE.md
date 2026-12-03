@@ -18,3 +18,7 @@ Rules for working in this repo. **This repo is public.**
 - Phone first: design for small screens, then widen.
 - Unfilled content is placeholder text marked with a `TODO` comment so it's easy to find.
 - Our own photos and our own words. Inspired by other sites, never copied.
+
+## Hosting
+- Live at https://hudson-paola-wedding-website.vercel.app
+- Vercel deploys automatically from `main`: every merged PR goes live, so anything on `main` is public.
