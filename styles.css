@@ -296,6 +296,7 @@ address { font-style: italic; margin: 0.5em 0 1.5em; }
 .faq summary::after { content: "+"; color: var(--gold); font-size: 1.4rem; line-height: 1; }
 .faq details[open] summary::after { content: "\2013"; }
 .faq details p { padding-bottom: 1rem; margin: 0; }
+.faq details a { color: var(--espresso); text-decoration-color: var(--gold); text-underline-offset: 3px; }
 
 /* RSVP */
 
