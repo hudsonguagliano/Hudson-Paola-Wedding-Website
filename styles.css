@@ -228,6 +228,13 @@ address { font-style: italic; margin: 0.5em 0 1.5em; }
 .card h3 { color: var(--gold); }
 .card p { margin: 0; }
 
+/* Dress code */
+
+.attire { display: grid; gap: 1.5rem; margin: 2rem auto; max-width: 520px; }
+.attire h3 { color: var(--gold); margin-bottom: 0.25em; }
+.attire p { margin: 0; }
+.note { font-size: 1.05rem; color: var(--espresso-soft); }
+
 /* Buttons */
 
 .button {
