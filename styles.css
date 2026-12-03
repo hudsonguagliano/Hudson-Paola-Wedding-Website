@@ -264,6 +264,24 @@ address { font-style: italic; margin: 0.5em 0 1.5em; }
 }
 .story-photo img { width: 100%; height: auto; background: var(--cream-deep); }
 
+/* Venue photo (Directions) */
+
+.venue-photo {
+  margin: 1.5rem auto 1.75rem;
+  padding: 8px;
+  background: var(--cream);
+  border: 1px solid rgba(184, 148, 90, 0.5);
+}
+/* Phones: crop the wide panorama so the church stays large enough to see */
+.venue-photo img {
+  width: 100%; height: auto;
+  aspect-ratio: 16 / 9; object-fit: cover; object-position: 35% 50%;
+  background: var(--cream-deep);
+}
+@media (min-width: 820px) {
+  .venue-photo img { aspect-ratio: auto; }
+}
+
 /* FAQ */
 
 .faq { text-align: left; margin-top: 1.5rem; border-top: 1px solid rgba(184, 148, 90, 0.4); }
