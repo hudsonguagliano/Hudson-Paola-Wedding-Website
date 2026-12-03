@@ -28,3 +28,4 @@ Rules for working in this repo. **This repo is public.**
 - Every new table gets Row Level Security enabled in the same SQL that creates it, with `revoke all` from `public`, `anon`, and `authenticated`, then only the grants and policies it needs. Auto-grant is off and auto-RLS is on in this project; still be explicit. Copy the pattern in `supabase/setup.sql`.
 - `rsvps` is insert-only for the public key: no select, update, or delete. Keep it that way.
 - After changing the database, test with the publishable key that allowed actions work and everything else is refused. Any test RSVP uses an obviously fake name and gets deleted in the dashboard afterwards.
+- RSVP emails: `supabase/functions/notify-rsvp/index.ts` is the source of truth for the deployed Edge Function. Never commit, ask for, or handle the Resend API key, the webhook secret, or the notification email address; they live only in Supabase secrets. Escape all guest text in emails and never log guest details.

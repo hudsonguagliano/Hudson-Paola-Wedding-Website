@@ -46,6 +46,14 @@ A website for the friends and family attending our wedding: everything they need
 - Setup: run `supabase/setup.sql` once in the Supabase SQL Editor.
 - Keep-alive: a GitHub Action pings Supabase every 3 days so the free project doesn't pause. It needs a repository secret named `SUPABASE_PUBLISHABLE_KEY`. (TODO: the workflow file is added separately, through GitHub's website.)
 
+### RSVP email notifications
+Every new RSVP sends us an email with the guest's name, whether they're attending, and their song request.
+- A Supabase **Database Webhook** on new rows in `rsvps` calls the **Edge Function** `notify-rsvp`, which sends the email through **Resend**.
+- Code: `supabase/functions/notify-rsvp/index.ts` (deployed by pasting it into Supabase → Edge Functions; keep the two in sync).
+- Secrets live only in Supabase → Edge Functions → Secrets: `RESEND_API_KEY`, `NOTIFY_EMAIL`, `WEBHOOK_SECRET`.
+- Only the webhook can trigger the function: it must send the `x-webhook-secret` header. "Verify JWT" is off on purpose because the publishable key is public.
+- If an email fails, the RSVP is still saved. Check Edge Functions → `notify-rsvp` → Logs.
+
 ### Backups
 The Supabase free plan has **no backups**. Export the RSVPs to CSV regularly (Supabase dashboard → Table Editor → `rsvps` → Export → CSV) and keep the file somewhere private, never in this repo.
 
