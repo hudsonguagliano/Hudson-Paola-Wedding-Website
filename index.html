@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Wedding of Hudson &amp; Paola · August 21, 2027</title>
+  <meta name="description" content="Hudson &amp; Paola are getting married on Saturday, August 21, 2027 in Palos Verdes Estates, CA. Times, directions, dress code, and travel details.">
+  <meta name="theme-color" content="#3b2a20">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Menu -->
+  <header class="site-header">
+    <a class="monogram" href="#top" aria-label="Back to top">H <span>&amp;</span> P</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Menu</span>
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Sections">
+      <a href="#timeline">Timeline</a>
+      <a href="#details">Details</a>
+      <a href="#dress-code">Dress Code</a>
+      <a href="#directions">Directions</a>
+      <a href="#registry">Registry</a>
+      <a href="#story">Our Story</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- 1. Hero -->
+    <section class="hero">
+      <img class="hero-photo" src="images/hero.jpg" alt="Hudson and Paola" fetchpriority="high">
+      <div class="hero-text">
+        <p class="label">The wedding of</p>
+        <h1 class="script">Hudson <span class="amp">&amp;</span> Paola</h1>
+        <div class="rule" aria-hidden="true"><span>&#10022;</span></div>
+        <p class="label">Saturday · August 21, 2027</p>
+        <p class="label small">Palos Verdes Estates, California</p>
+      </div>
+    </section>
+
+    <!-- 2. Countdown -->
+    <section class="countdown" aria-labelledby="countdown-title">
+      <h2 id="countdown-title" class="label">Counting down to forever</h2>
+      <div class="countdown-grid" id="countdown">
+        <div><span class="num" data-unit="days">--</span><span class="unit">Days</span></div>
+        <div><span class="num" data-unit="hours">--</span><span class="unit">Hours</span></div>
+        <div><span class="num" data-unit="minutes">--</span><span class="unit">Minutes</span></div>
+        <div><span class="num" data-unit="seconds">--</span><span class="unit">Seconds</span></div>
+      </div>
+      <p class="countdown-done" hidden>Today's the day!</p>
+    </section>
+
+    <!-- 3. Timeline -->
+    <section id="timeline" class="section">
+      <h2 class="script">The Day</h2>
+      <p class="label">Saturday · August 21, 2027</p>
+      <!-- TODO: fill in real times -->
+      <ol class="timeline">
+        <li><span class="time">TBA</span><span class="event label">Ceremony</span><span class="where">The Neighborhood Church</span></li>
+        <li><span class="time">TBA</span><span class="event label">Cocktail Hour</span><span class="where">Details coming soon</span></li>
+        <li><span class="time">TBA</span><span class="event label">Dinner</span><span class="where">Details coming soon</span></li>
+        <li><span class="time">TBA</span><span class="event label">Dancing</span><span class="where">Details coming soon</span></li>
+      </ol>
+    </section>
+
+    <!-- 4. Details -->
+    <section id="details" class="section alt">
+      <h2 class="script">Details</h2>
+      <div class="cards">
+        <article class="card">
+          <h3 class="label">Travel</h3>
+          <!-- TODO: airports, parking, rideshare -->
+          <p>Travel details are coming soon. Check back here for the nearest airports and the best ways to get around.</p>
+        </article>
+        <article class="card">
+          <h3 class="label">Hotels</h3>
+          <!-- TODO: hotel names, booking links, block dates -->
+          <p>We're arranging hotel recommendations nearby. Details coming soon.</p>
+        </article>
+        <article class="card">
+          <h3 class="label">Welcome Party</h3>
+          <!-- TODO: confirm whether there is a welcome party, plus time and place -->
+          <p>Details coming soon.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Dress code -->
+    <section id="dress-code" class="section">
+      <h2 class="script">Dress Code</h2>
+      <!-- TODO: dress code -->
+      <p class="label big">To be announced</p>
+      <p>We'll share the dress code here soon.</p>
+    </section>
+
+    <!-- 6. Directions -->
+    <section id="directions" class="section alt">
+      <h2 class="script">Directions</h2>
+      <p class="label">The Neighborhood Church</p>
+      <address>
+        415 Paseo Del Mar<br>
+        Palos Verdes Estates, CA 90274
+      </address>
+      <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=The+Neighborhood+Church+415+Paseo+Del+Mar+Palos+Verdes+Estates+CA+90274" target="_blank" rel="noopener">Open in Maps</a>
+    </section>
+
+    <!-- 7. Registry -->
+    <section id="registry" class="section">
+      <h2 class="script">Registry</h2>
+      <p>Your presence is the greatest gift. For those who have asked, our registry will be linked here soon.</p>
+      <!-- TODO: registry link (replace href and remove aria-disabled) -->
+      <a class="button" href="#registry" aria-disabled="true">Coming Soon</a>
+    </section>
+
+    <!-- 8. Our story -->
+    <section id="story" class="section alt">
+      <h2 class="script">Our Story</h2>
+      <figure class="story-photo">
+        <img src="images/story.jpg" alt="Hudson and Paola together" loading="lazy">
+      </figure>
+      <!-- TODO: our story -->
+      <p>Our story is coming soon.</p>
+    </section>
+
+    <!-- 9. FAQ -->
+    <section id="faq" class="section">
+      <h2 class="script">Questions</h2>
+      <!-- TODO: real questions and answers -->
+      <div class="faq">
+        <details>
+          <summary>Question coming soon</summary>
+          <p>Answer coming soon.</p>
+        </details>
+        <details>
+          <summary>Question coming soon</summary>
+          <p>Answer coming soon.</p>
+        </details>
+        <details>
+          <summary>Question coming soon</summary>
+          <p>Answer coming soon.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- 10. RSVP: version 2 -->
+
+    <!-- 11. Closing -->
+    <section class="closing">
+      <div class="rule" aria-hidden="true"><span>&#10022;</span></div>
+      <p class="script closing-line">We can't wait to celebrate with you</p>
+      <p class="label">August 21, 2027 · Palos Verdes Estates</p>
+      <p class="monogram large">H <span>&amp;</span> P</p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
