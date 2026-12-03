@@ -8,9 +8,9 @@ Rules for working in this repo. **This repo is public.**
 - Don't merge PRs. Hudson or Paola merges.
 
 ## Secrets and personal info
-- Never put secrets in the code: API keys, tokens, passwords, database URLs. Use environment variables (Vercel project settings) and keep `.env*` files out of git.
+- Never put secrets in the code: secret API keys, tokens, passwords, database connection strings. (The Supabase project URL and publishable key are public by design.) Use environment variables (Vercel project settings) and keep `.env*` files out of git.
 - Never put personal info in the code: guest lists, guest names, phone numbers, emails, or home addresses. Public venue addresses (the church) are fine.
-- RSVP data (version 2) lives only in the database, never in the repo, and guests can add an RSVP but never read anyone else's.
+- Never put a secret key (`sb_secret_...`) in code, config, docs, or chat, and never ask for one. The site only uses the publishable key in `config.js`.
 
 ## Project
 - `README.md` is the spec and the source of truth for sections, look, and scope.
@@ -22,3 +22,9 @@ Rules for working in this repo. **This repo is public.**
 ## Hosting
 - Live at https://hudson-paola-wedding-website.vercel.app
 - Vercel deploys automatically from `main`: every merged PR goes live, so anything on `main` is public.
+
+## Database (Supabase) rules
+- RSVP data lives only in Supabase. Guest names never go in the code, the repo, test files, or commit messages. CSV exports stay out of the repo.
+- Every new table gets Row Level Security enabled in the same SQL that creates it, with `revoke all` from `public`, `anon`, and `authenticated`, then only the grants and policies it needs. Auto-grant is off and auto-RLS is on in this project; still be explicit. Copy the pattern in `supabase/setup.sql`.
+- `rsvps` is insert-only for the public key: no select, update, or delete. Keep it that way.
+- After changing the database, test with the publishable key that allowed actions work and everything else is refused. Any test RSVP uses an obviously fake name and gets deleted in the dashboard afterwards.

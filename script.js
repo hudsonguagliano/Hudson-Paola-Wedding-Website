@@ -58,3 +58,71 @@
     img.addEventListener("error", function () { img.style.visibility = "hidden"; });
   });
 })();
+
+// RSVP form: sends each RSVP straight to Supabase.
+// The public key can only add RSVPs, never read them (see supabase/setup.sql).
+(function () {
+  var form = document.getElementById("rsvp-form");
+  if (!form) return;
+  var errorBox = form.querySelector(".rsvp-error");
+  var button = form.querySelector('button[type="submit"]');
+  var thanks = document.querySelector(".rsvp-thanks");
+
+  function showError(message) {
+    errorBox.textContent = message;
+    errorBox.hidden = false;
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    errorBox.hidden = true;
+
+    var name = form.full_name.value.trim();
+    var choice = form.querySelector('input[name="attending"]:checked');
+    var song = form.song_request.value.trim();
+
+    if (!name) {
+      showError("Please enter your full name.");
+      form.full_name.focus();
+      return;
+    }
+    if (!choice) {
+      showError("Please let us know if you'll be attending.");
+      return;
+    }
+
+    var attending = choice.value === "yes";
+    button.disabled = true;
+    button.textContent = "Sending…";
+
+    fetch(window.SUPABASE_URL + "/rest/v1/rsvps", {
+      method: "POST",
+      headers: {
+        apikey: window.SUPABASE_PUBLISHABLE_KEY,
+        "Content-Type": "application/json",
+        // Don't ask for the saved row back: guests aren't allowed to read RSVPs.
+        Prefer: "return=minimal"
+      },
+      body: JSON.stringify({
+        full_name: name.slice(0, 100),
+        attending: attending,
+        song_request: song ? song.slice(0, 200) : null,
+        website: form.website.value
+      })
+    })
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        form.hidden = true;
+        thanks.querySelector(".thanks-message").textContent = attending
+          ? "We can't wait to celebrate with you on August 21!"
+          : "We'll miss you, and we're so grateful you let us know.";
+        thanks.hidden = false;
+        thanks.focus();
+      })
+      .catch(function () {
+        showError("Sorry, something went wrong sending your RSVP. Please try again in a moment.");
+        button.disabled = false;
+        button.textContent = "Send RSVP";
+      });
+  });
+})();

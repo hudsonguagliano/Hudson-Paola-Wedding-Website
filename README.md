@@ -39,9 +39,15 @@ A website for the friends and family attending our wedding: everything they need
 - No guest list, phone numbers, or home addresses anywhere in the code. This repo is public.
 
 ## Version 2: RSVP
-- Full name, attending yes/no, meal choice, song request
-- Plus-ones: "We've reserved a seat in your honor. Your invitation lists everyone included."
-- Saved to a database where guests can **add** an RSVP but never **see** anyone else's. Only we can read them.
+- Full name (required), attending yes/no (a heart for Yes, an X for No), song request (optional): "What song will get you on the dance floor?"
+- Plus-ones: "We've reserved a seat in your honor. Due to limited space, we're only able to accommodate the guests named on your invitation. Please RSVP individually for each guest. Thank you for understanding!"
+- RSVP deadline: TODO
+- Saved to a database (Supabase) where guests can **add** an RSVP but never **see** anyone else's. Only we can read them.
+- Setup: run `supabase/setup.sql` once in the Supabase SQL Editor.
+- Keep-alive: a GitHub Action pings Supabase every 3 days so the free project doesn't pause. It needs a repository secret named `SUPABASE_PUBLISHABLE_KEY`. (TODO: the workflow file is added separately, through GitHub's website.)
+
+### Backups
+The Supabase free plan has **no backups**. Export the RSVPs to CSV regularly (Supabase dashboard → Table Editor → `rsvps` → Export → CSV) and keep the file somewhere private, never in this repo.
 
 ## How we'll know it's working
 - Guests can find the time, place, and dress code in under 10 seconds on a phone
