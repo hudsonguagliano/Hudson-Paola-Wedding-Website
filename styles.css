@@ -344,7 +344,7 @@ address { font-style: italic; margin: 0.5em 0 1.5em; }
 
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
-.plus-one { text-align: center; font-size: 1.05rem; color: var(--espresso-soft); margin: 1.25rem 0; }
+.plus-one { text-align: center; font-size: 1.05rem; font-weight: 600; color: var(--espresso); margin: 1.25rem 0; }
 
 .rsvp-error { text-align: center; color: #9b3b2e; font-size: 1.05rem; }
 
