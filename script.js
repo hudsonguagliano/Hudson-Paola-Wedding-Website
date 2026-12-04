@@ -126,3 +126,12 @@
       });
   });
 })();
+
+// Registry QR code: drawn from the "View our registry" link, so changing
+// that one link in index.html updates the QR code too. Generated locally (qr.js).
+(function () {
+  var link = document.querySelector(".registry-link");
+  var box = document.querySelector(".registry-qr");
+  if (!link || !box || !window.QR) return;
+  box.innerHTML = window.QR.toSvg(link.href, { dark: "#3b2a20" });
+})();
