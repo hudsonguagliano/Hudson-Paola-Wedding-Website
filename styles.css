@@ -263,6 +263,27 @@ address { font-style: italic; margin: 0.5em 0 1.5em; }
   border-color: var(--gold); pointer-events: none;
 }
 
+/* Registry: faded church photo behind, like an invitation card */
+
+.registry {
+  color: var(--cream);
+  text-align: center;
+  padding: 5rem 1.5rem;
+  background:
+    linear-gradient(rgba(59, 42, 32, 0.8), rgba(59, 42, 32, 0.86)),
+    url("images/church-coast.jpg") center / cover no-repeat;
+}
+.registry-inner { max-width: 720px; margin: 0 auto; }
+.registry h2.script { color: var(--cream); font-size: 3.6rem; }
+.registry-inner > p { max-width: 560px; margin: 0.5rem auto 2.5rem; font-size: 1.25rem; }
+
+.registry-links { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.registry .button { background: var(--cream); color: var(--espresso); border-color: var(--cream); }
+.registry .button:hover, .registry .button:focus-visible { background: var(--gold); border-color: var(--gold); color: var(--cream); }
+.registry-url { margin: 0; font-size: 1.1rem; }
+.registry-url a { color: var(--cream); text-decoration-color: var(--gold); text-underline-offset: 4px; overflow-wrap: anywhere; }
+.registry-url a:hover, .registry-url a:focus-visible { color: var(--gold); }
+
 /* Our story */
 
 .story-photo {
