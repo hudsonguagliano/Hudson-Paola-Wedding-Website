@@ -1,62 +1,50 @@
 # Hudson & Paola Wedding Website
 
-A website for the friends and family attending our wedding: everything they need to know in one place, easy to read on a phone.
+Everything our guests need for the wedding, in one place and easy to read on a phone.
 
+**Live:** https://hudson-paola-wedding-website.vercel.app
 **Date:** Saturday, August 21, 2027
 **Place:** The Neighborhood Church, Palos Verdes Estates, CA
-**Theme:** beach wedding
 
-## Who it's for
-- Guests, mostly on their phones, checking times, directions, dress code, and hotels
-- Us: one link to share instead of answering the same questions over and over
+## What's on the page
+1. **Hero:** our photo and the menu
+2. **Countdown** to the 4:00 PM ceremony
+3. **The Day:** photos, ceremony, cocktail hour, dinner, dancing, after party
+4. **Details:** travel, welcome party (TODO), and five hotels from most to least expensive
+5. **Dress code:** Summer Formal
+6. **Directions:** venue photo, church address, and a Maps link
+7. **Registry:** link to our Zola registry, over a faded photo of the church
+8. **Our story:** our photo (story text TODO)
+9. **FAQ:** parking, plus-ones, what to wear
+10. **RSVP:** the form described below (deadline TODO)
+11. **Closing:** "We can't wait to celebrate with you"
 
-## Look and feel
-- Romantic and elegant, inspired by vintage wedding stationery, with a beach touch
-- Colors: espresso brown, warm cream, soft sage, and gold accents (maybe a hint of ocean blue)
-- Fonts: script for section titles, spaced ALL-CAPS serif for labels, italic serif for body text
-- Our own photos and our own words. Inspired by other sites, never copied.
+Texting the link shows a preview card with our photo, and the browser tab shows an H&P icon.
 
-## Sections (in order)
-1. **Hero:** our photo, menu, "The wedding of Hudson & Paola"
-2. **Countdown** to August 21, 2027
-3. **Timeline:** TODO: ceremony, cocktail hour, dinner, dance times
-4. **Details:** TODO: travel, hotels, any welcome party
-5. **Dress code:** TODO
-6. **Directions:** church address with a map link
-7. **Registry:** TODO: link
-8. **Our story:** our photo plus TODO: our story
-9. **FAQ:** TODO: questions and answers
-10. **RSVP** (version 2)
-11. **Closing:** "We can't wait to celebrate with you," with the date and city
+## How it's built
+- Plain HTML, CSS, and JavaScript: `index.html`, `styles.css`, `script.js`. No frameworks, no build step.
+- **Hosting:** Vercel. Every merge to `main` goes live automatically, about a minute later.
+- **Look:** espresso, cream, sage, and gold; script titles, spaced capital labels, italic serif text. Our own photos and our own words.
 
-## Version 1 does
-- Every section above except the RSVP, with placeholder text where TODOs aren't filled in yet
-- Works great on a phone
-- Live on Vercel
+## RSVPs
+- Guests enter their full name, whether they're attending (heart or X), and an optional song request. Each guest named on an invitation RSVPs separately.
+- RSVPs save to a **Supabase** table, `rsvps`. The site's public key can only **add** RSVPs; it can't read, change, or delete them. Only we can see them, in the Supabase dashboard.
+- Database setup: `supabase/setup.sql`, run once in the Supabase SQL Editor.
 
-## Version 1 does NOT do
-- RSVPs (version 2)
-- No guest list, phone numbers, or home addresses anywhere in the code. This repo is public.
-
-## Version 2: RSVP
-- Full name (required), attending yes/no (a heart for Yes, an X for No), song request (optional): "What song will get you on the dance floor?"
-- Plus-ones: "We've reserved a seat in your honor. Due to limited space, we're only able to accommodate the guests named on your invitation. Please RSVP individually for each guest. Thank you for understanding!"
-- RSVP deadline: TODO
-- Saved to a database (Supabase) where guests can **add** an RSVP but never **see** anyone else's. Only we can read them.
-- Setup: run `supabase/setup.sql` once in the Supabase SQL Editor.
-- Keep-alive: a GitHub Action pings Supabase every 3 days so the free project doesn't pause. It needs a repository secret named `SUPABASE_PUBLISHABLE_KEY`. (TODO: the workflow file is added separately, through GitHub's website.)
-
-### RSVP email notifications
-Every new RSVP sends us an email with the guest's name, whether they're attending, and their song request.
-- A Supabase **Database Webhook** on new rows in `rsvps` calls the **Edge Function** `notify-rsvp`, which sends the email through **Resend**.
-- Code: `supabase/functions/notify-rsvp/index.ts` (deployed by pasting it into Supabase → Edge Functions; keep the two in sync).
-- Secrets live only in Supabase → Edge Functions → Secrets: `RESEND_API_KEY`, `NOTIFY_EMAIL`, `WEBHOOK_SECRET`.
-- Only the webhook can trigger the function: it must send the `x-webhook-secret` header. "Verify JWT" is off on purpose because the publishable key is public.
+## RSVP email
+Each new RSVP emails us the guest's name, their answer, and their song request.
+- A Supabase **Database Webhook** on new `rsvps` rows calls the **Edge Function** `notify-rsvp`, which sends the email through **Resend**.
+- Code: `supabase/functions/notify-rsvp/index.ts`. It's deployed by pasting it into Supabase → Edge Functions, so keep the two in sync.
+- Only the webhook can trigger the function: it must send a secret header. Guest text is escaped in the email, and guest details never go in the logs.
 - If an email fails, the RSVP is still saved. Check Edge Functions → `notify-rsvp` → Logs.
 
-### Backups
-The Supabase free plan has **no backups**. Export the RSVPs to CSV regularly (Supabase dashboard → Table Editor → `rsvps` → Export → CSV) and keep the file somewhere private, never in this repo.
+## Keep-alive
+Supabase pauses free projects after about a week without activity. The GitHub Action `.github/workflows/keep-supabase-awake.yml` pings a tiny `keep_alive()` function every 3 days. It reads no guest data and prints nothing but a status code.
 
-## How we'll know it's working
-- Guests can find the time, place, and dress code in under 10 seconds on a phone
-- We get fewer "what time is it?" texts
+## Keys and secrets
+- The Supabase URL and **publishable** key in `config.js` are public by design.
+- Everything secret lives outside this repo: the Resend key and webhook secret in Supabase → Edge Functions → Secrets, and the keep-alive key in GitHub → Settings → Secrets.
+- This repo is public: no secret keys, guest names, or RSVP data, ever.
+
+## Backups
+The Supabase free plan has **no backups**. Export RSVPs to CSV regularly (Supabase → Table Editor → `rsvps` → Export → CSV) and keep the file somewhere private, never in this repo.

@@ -13,7 +13,7 @@ Rules for working in this repo. **This repo is public.**
 - Never put a secret key (`sb_secret_...`) in code, config, docs, or chat, and never ask for one. The site only uses the publishable key in `config.js`.
 
 ## Project
-- `README.md` is the spec and the source of truth for sections, look, and scope.
+- `README.md` describes the site as it is now (sections, RSVP, email, hosting). Update it when a change affects any of those.
 - Plain HTML, CSS, and JS. No frameworks, no build step. Deployed as a static site on Vercel.
 - Phone first: design for small screens, then widen.
 - Unfilled content is placeholder text marked with a `TODO` comment so it's easy to find.
