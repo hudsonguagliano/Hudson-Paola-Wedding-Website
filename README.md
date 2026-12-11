@@ -8,7 +8,7 @@ Everything our guests need for the wedding, in one place and easy to read on a p
 
 ## What's on the page
 1. **Hero:** our photo and the menu
-2. **Countdown** to the 4:00 PM ceremony
+2. **Countdown** to the 4:00 PM ceremony, with "Add to calendar" buttons (Apple/Outlook file `wedding.ics`, and Google Calendar)
 3. **The Day:** photos, ceremony, cocktail hour, dinner, dancing, after party
 4. **Details:** travel, welcome party (TODO), and five hotels from most to least expensive
 5. **Dress code:** Summer Formal

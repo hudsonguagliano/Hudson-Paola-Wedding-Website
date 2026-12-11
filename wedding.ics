@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hudson & Paola//Wedding Website//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wedding-2027-08-21@hudson-paola-wedding-website.vercel.app
+DTSTAMP:20261211T000000Z
+DTSTART:20270821T230000Z
+DTEND:20270822T040000Z
+SUMMARY:Hudson & Paola's Wedding
+LOCATION:The Neighborhood Church\, 415 Paseo Del Mar\, Palos Verdes Estates
+ \, CA 90274
+DESCRIPTION:Ceremony at 4:00 PM at The Neighborhood Church. Times\, directi
+ ons\, dress code\, and RSVP: https://hudson-paola-wedding-website.vercel.a
+ pp
+URL:https://hudson-paola-wedding-website.vercel.app
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hudson & Paola's Wedding is tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
