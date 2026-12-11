@@ -8,7 +8,7 @@ Everything our guests need for the wedding, in one place and easy to read on a p
 
 ## What's on the page
 1. **Hero:** our photo and the menu
-2. **Countdown** to the 4:00 PM ceremony, with "Add to calendar" buttons (Apple/Outlook file `wedding.ics`, and Google Calendar)
+2. **Countdown** to the 4:00 PM ceremony
 3. **The Day:** photos, ceremony, cocktail hour, dinner, dancing, after party
 4. **Details:** travel, welcome party (TODO), and five hotels from most to least expensive
 5. **Dress code:** Summer Formal
@@ -16,7 +16,7 @@ Everything our guests need for the wedding, in one place and easy to read on a p
 7. **Registry:** link to our Zola registry, over a faded photo of the church
 8. **Our story:** our photo (story text TODO)
 9. **FAQ:** parking, plus-ones, what to wear
-10. **RSVP:** the form described below (deadline TODO)
+10. **RSVP:** the form described below (deadline TODO), with "Add to calendar" buttons underneath (Apple/Outlook file `wedding.ics`, and Google Calendar)
 11. **Closing:** "We can't wait to celebrate with you"
 
 Texting the link shows a preview card with our photo, and the browser tab shows an H&P icon.
