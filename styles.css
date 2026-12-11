@@ -180,16 +180,6 @@ address { font-style: italic; margin: 0.5em 0 1.5em; }
 }
 .countdown-done { font-family: var(--script); font-style: normal; font-size: 2.4rem; margin: 0; }
 
-.add-calendar { margin-top: 1.75rem; }
-.add-calendar .label { color: var(--sage); font-size: 0.7rem; margin-bottom: 0.75rem; }
-.add-calendar-buttons { display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap; }
-.cal-button {
-  font-style: normal; text-transform: uppercase; letter-spacing: 0.2em; font-size: 0.72rem;
-  color: var(--cream); text-decoration: none;
-  border: 1px solid var(--gold); padding: 0.8rem 1.25rem; min-height: 44px;
-  display: inline-flex; align-items: center;
-}
-.cal-button:hover, .cal-button:focus-visible { background: var(--gold); color: var(--espresso); }
 
 /* Sections */
 
@@ -415,6 +405,18 @@ address { font-style: italic; margin: 0.5em 0 1.5em; }
 .rsvp-thanks { text-align: center; }
 .rsvp-thanks:focus { outline: none; }
 .thanks-title { font-size: 3rem; }
+
+/* Add to calendar (under the RSVP form and the thank-you message) */
+.add-calendar { max-width: 480px; margin: 2rem auto 0; text-align: center; }
+.add-calendar .label { color: var(--gold); margin-bottom: 0.75rem; }
+.add-calendar-buttons { display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap; }
+.cal-button {
+  font-style: normal; text-transform: uppercase; letter-spacing: 0.2em; font-size: 0.72rem;
+  color: var(--espresso); text-decoration: none;
+  border: 1px solid var(--espresso); padding: 0.8rem 1.25rem; min-height: 44px;
+  display: inline-flex; align-items: center;
+}
+.cal-button:hover, .cal-button:focus-visible { background: var(--espresso); color: var(--cream); }
 
 /* Closing */
 
