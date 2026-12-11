@@ -30,6 +30,7 @@ Texting the link shows a preview card with our photo, and the browser tab shows 
 - Guests enter their full name, whether they're attending (heart or X), and an optional song request. Each guest named on an invitation RSVPs separately.
 - RSVPs save to a **Supabase** table, `rsvps`. The site's public key can only **add** RSVPs; it can't read, change, or delete them. Only we can see them, in the Supabase dashboard.
 - Database setup: `supabase/setup.sql`, run once in the Supabase SQL Editor.
+- **Summaries:** `supabase/reports.sql` adds four private views in Supabase → Table Editor: `rsvp_summary` (totals), `rsvp_attending` (A to Z), `rsvp_songs` (for the DJ), and `rsvp_possible_duplicates`.
 
 ## RSVP email
 Each new RSVP emails us the guest's name, their answer, and their song request.
