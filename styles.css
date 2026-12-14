@@ -393,7 +393,8 @@ address { font-style: italic; margin: 0.5em 0 1.5em; }
 .choice input:checked ~ .choice-text { color: var(--espresso); }
 .choice input:focus-visible + .choice-icon { outline: 2px solid var(--gold); outline-offset: 3px; }
 
-.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+/* Honeypot spam trap: never visible to guests */
+.hp { display: none !important; }
 
 .plus-one { text-align: center; font-size: 1.05rem; font-weight: 600; color: var(--espresso); margin: 1.25rem 0; }
 
