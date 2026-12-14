@@ -215,8 +215,7 @@
     <!-- 10. RSVP -->
     <section id="rsvp" class="section alt">
       <h2 class="script">RSVP</h2>
-      <!-- TODO: RSVP deadline -->
-      <p class="label">Kindly respond by <span class="deadline">date to come</span></p>
+      <p class="label">Kindly respond by <span class="deadline">June 30, 2027</span></p>
 
       <form id="rsvp-form" class="rsvp-form" novalidate>
         <div class="rsvp-card">
@@ -249,8 +248,10 @@
           <input id="rsvp-song" name="song_request" type="text" maxlength="200" placeholder="What song will get you on the dance floor?">
         </div>
 
-        <!-- Honeypot: hidden from people; bots that fill it in are rejected -->
-        <div class="hp" aria-hidden="true">
+        <!-- Honeypot: never shown to people (hidden attribute + display: none,
+             so it stays hidden even if the stylesheet doesn't load).
+             Bots that fill it in are rejected by the database. -->
+        <div class="hp" hidden aria-hidden="true">
           <label for="rsvp-website">Leave this empty</label>
           <input id="rsvp-website" name="website" type="text" tabindex="-1" autocomplete="off">
         </div>
