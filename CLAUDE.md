@@ -9,7 +9,7 @@ Rules for working in this repo. **This repo is public.**
 
 ## Secrets and personal info
 - Never put secrets in the code: secret API keys, tokens, passwords, database connection strings. (The Supabase project URL and publishable key are public by design.) Use environment variables (Vercel project settings) and keep `.env*` files out of git.
-- Never put personal info in the code: guest lists, guest names, phone numbers, emails, or home addresses. Public venue addresses (the church) are fine.
+- Never put personal info in the code: guest lists, guest names, phone numbers, emails, or home addresses. Public venue addresses (the church) are fine. Paola's and Hudson's phone numbers in the contact line under the RSVP are there on purpose (their choice); don't add other personal numbers or emails.
 - Never put a secret key (`sb_secret_...`) in code, config, docs, or chat, and never ask for one. The site only uses the publishable key in `config.js`.
 
 ## Project
