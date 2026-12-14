@@ -14,7 +14,7 @@ Everything our guests need for the wedding, in one place and easy to read on a p
 5. **Dress code:** Summer Formal
 6. **Directions:** venue photo, church address, and a Maps link
 7. **Registry:** link to our Zola registry, over a faded photo of the church
-8. **Our story:** our photo and how we met, in our own words
+8. **Our story:** our photo and how we met, told as a story
 9. **FAQ:** parking, plus-ones, what to wear
 10. **RSVP:** the form described below (respond by June 30, 2027), with "Add to calendar" buttons underneath (Apple/Outlook file `wedding.ics`, and Google Calendar), then "Feel free to contact us with any questions" with Paola's and Hudson's numbers
 11. **Closing:** "We can't wait to celebrate with you"
