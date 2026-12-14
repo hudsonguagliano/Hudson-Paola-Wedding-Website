@@ -295,6 +295,9 @@ address { font-style: italic; margin: 0.5em 0 1.5em; }
   border: 1px solid rgba(184, 148, 90, 0.5);
 }
 .story-photo img { width: 100%; height: auto; background: var(--cream-deep); }
+.story-text { max-width: 560px; margin: 0 auto; font-size: 1.1rem; line-height: 1.7; }
+.story-text p { margin: 0 0 1.1em; }
+.story-text .story-lead { font-style: italic; font-size: 1.3rem; text-align: center; color: var(--espresso); }
 
 /* Venue photo (Directions) */
 
