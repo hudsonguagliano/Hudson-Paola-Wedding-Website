@@ -418,6 +418,11 @@ address { font-style: italic; margin: 0.5em 0 1.5em; }
 }
 .cal-button:hover, .cal-button:focus-visible { background: var(--espresso); color: var(--cream); }
 
+/* Contact line (under Add to calendar) */
+.contact-us { max-width: 480px; margin: 2rem auto 0; text-align: center; font-style: italic; }
+.contact-us p { margin: 0 0 0.25rem; }
+.contact-us a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
 /* Closing */
 
 .closing {
