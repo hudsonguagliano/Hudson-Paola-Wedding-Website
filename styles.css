@@ -437,6 +437,79 @@ address { font-style: italic; margin: 0.5em 0 1.5em; }
 .closing .label { color: var(--sage); }
 .closing .monogram { color: var(--cream); }
 
+/* Scrapbook (very bottom): tilted snapshots with tape on sandy paper */
+
+.scrapbook {
+  position: relative;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(184, 148, 90, 0.08) 0 2px, transparent 3px) 0 0 / 23px 23px,
+    radial-gradient(circle at 70% 60%, rgba(122, 156, 173, 0.07) 0 1.5px, transparent 2.5px) 0 0 / 31px 31px,
+    linear-gradient(180deg, var(--cream-deep), #e9dcc3);
+  padding: 4.5rem 1.25rem 4rem;
+  overflow: hidden;
+}
+/* Soft wave along the top edge, like the shoreline */
+.scrapbook::before {
+  content: "";
+  position: absolute; top: 0; left: 0; right: 0; height: 28px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 28' preserveAspectRatio='none'%3E%3Cpath d='M0 0h120v10c-15 0-15 12-30 12S75 10 60 10 45 22 30 22 15 10 0 10z' fill='%233b2a20'/%3E%3C/svg%3E") repeat-x 0 0 / 120px 28px;
+}
+.scrapbook-photos {
+  max-width: 1040px; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem 0.6rem;
+  align-items: center;
+}
+.snap {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  background: #fffdf8;
+  padding: 7px 7px 24px;
+  box-shadow: 0 6px 18px rgba(59, 42, 32, 0.18), 0 1px 3px rgba(59, 42, 32, 0.12);
+  transform: rotate(var(--tilt, -3deg)) translate(var(--dx, 0), var(--dy, 0));
+}
+.snap img { display: block; width: 100%; height: auto; }
+/* Washi tape across the top */
+.snap::before {
+  content: "";
+  position: absolute; top: -10px; left: 50%;
+  width: 38%; max-width: 92px; height: 20px;
+  transform: translateX(-50%) rotate(var(--tape, -4deg));
+  background: var(--tape-color, rgba(163, 177, 138, 0.6));
+  box-shadow: 0 1px 2px rgba(59, 42, 32, 0.08);
+}
+.snap-kiss1   { grid-area: kiss1;   --tilt: -4deg;   --tape-color: rgba(184, 148, 90, 0.45); }
+.snap-ferris  { grid-area: ferris;  --tilt: 3deg;    --tape: 5deg; }
+.snap-lloyds  { grid-area: lloyds;  --tilt: -2deg;   --tape-color: rgba(122, 156, 173, 0.45); }
+.snap-umbrella{ grid-area: umbrella;--tilt: 2.5deg;  --tape: 3deg; --tape-color: rgba(184, 148, 90, 0.45); }
+.snap-french  { grid-area: french;  --tilt: -3deg;   --tape: -6deg; }
+.snap-kiss2   { grid-area: kiss2;   --tilt: 4deg;    --tape: 4deg; --tape-color: rgba(122, 156, 173, 0.45); }
+
+/* Proposal photos bookend the collage on opposite sides */
+.scrapbook-photos {
+  grid-template-areas:
+    "kiss1    ferris"
+    "kiss1    lloyds"
+    "umbrella kiss2"
+    "french   kiss2";
+}
+.snap-ferris, .snap-lloyds { --dx: -6%; }
+.snap-umbrella, .snap-french { --dx: 6%; }
+
+
+@media (min-width: 820px) {
+  .scrapbook { padding: 5rem 2rem 4.5rem; }
+  .scrapbook-photos { gap: 1.5rem 1.25rem; }
+  .snap { padding: 10px 10px 34px; }
+  .snap::before { top: -12px; height: 24px; }
+  .scrapbook-photos {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.1fr);
+    grid-template-areas:
+      "kiss1 ferris   lloyds kiss2"
+      "kiss1 umbrella french kiss2";
+  }
+}
+
 /* Wider screens */
 
 @media (min-width: 820px) {
