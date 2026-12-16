@@ -82,18 +82,18 @@
     var song = form.song_request.value.trim();
 
     if (!name) {
-      showError("Please enter your full name.");
+      showError(t("errName"));
       form.full_name.focus();
       return;
     }
     if (!choice) {
-      showError("Please let us know if you'll be attending.");
+      showError(t("errChoice"));
       return;
     }
 
     var attending = choice.value === "yes";
     button.disabled = true;
-    button.textContent = "Sending…";
+    button.textContent = t("sending");
 
     fetch(window.SUPABASE_URL + "/rest/v1/rsvps", {
       method: "POST",
@@ -113,16 +113,14 @@
       .then(function (res) {
         if (!res.ok) throw new Error("HTTP " + res.status);
         form.hidden = true;
-        thanks.querySelector(".thanks-message").textContent = attending
-          ? "We can't wait to celebrate with you on August 21!"
-          : "We'll miss you, and we're so grateful you let us know.";
+        thanks.querySelector(".thanks-message").textContent = attending ? t("thanksYes") : t("thanksNo");
         thanks.hidden = false;
         thanks.focus();
       })
       .catch(function () {
-        showError("Sorry, something went wrong sending your RSVP. Please try again in a moment.");
+        showError(t("errSend"));
         button.disabled = false;
-        button.textContent = "Send RSVP";
+        button.textContent = t("sendRsvp");
       });
   });
 })();

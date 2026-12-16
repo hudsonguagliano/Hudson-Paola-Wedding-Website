@@ -20,10 +20,13 @@ Everything our guests need for the wedding, in one place and easy to read on a p
 11. **Closing:** "We can't wait to celebrate with you"
 12. **Scrapbook:** our photos at the very bottom, taped in like beach snapshots, with the two proposal photos on opposite sides (`images/scrap-*.jpg`)
 
+**English / Spanish:** the EN | ES switch in the header (next to the menu) shows the whole page in Spanish, RSVP messages included. The site remembers each guest's choice, and phones set to Spanish open in Spanish. To send someone the Spanish version directly, use https://hudson-paola-wedding-website.vercel.app/?lang=es
+
 Texting the link shows a preview card with our photo, and the browser tab shows an H&P icon.
 
 ## How it's built
 - Plain HTML, CSS, and JavaScript: `index.html`, `styles.css`, `script.js`. No frameworks, no build step.
+- **Spanish:** English text lives in `index.html`; the Spanish lives in `i18n.js`, matched by each element's `data-i18n` key. When you change English text, update its Spanish in `i18n.js` too.
 - **Hosting:** Vercel. Every merge to `main` goes live automatically, about a minute later.
 - **Look:** espresso, cream, sage, and gold; script titles, spaced capital labels, italic serif text. Our own photos and our own words.
 
