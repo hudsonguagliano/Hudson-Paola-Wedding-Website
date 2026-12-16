@@ -36,191 +36,197 @@
 
   <!-- Menu -->
   <header class="site-header">
-    <a class="monogram" href="#top" aria-label="Back to top">H <span>&amp;</span> P</a>
+    <a class="monogram" href="#top" aria-label="Back to top" data-i18n-aria="toTop">H <span>&amp;</span> P</a>
+    <div class="header-right">
+    <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+      <button type="button" lang="en" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" lang="es" data-lang="es" aria-pressed="false">ES</button>
+    </div>
     <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
-      <span class="sr-only">Menu</span>
+      <span class="sr-only" data-i18n="menu">Menu</span>
       <span class="bar"></span><span class="bar"></span><span class="bar"></span>
     </button>
     <nav id="site-nav" class="site-nav" aria-label="Sections">
-      <a href="#timeline">Timeline</a>
-      <a href="#details">Details</a>
-      <a href="#dress-code">Dress Code</a>
-      <a href="#directions">Directions</a>
-      <a href="#registry">Registry</a>
-      <a href="#story">Our Story</a>
-      <a href="#faq">FAQ</a>
+      <a href="#timeline" data-i18n="navTimeline">Timeline</a>
+      <a href="#details" data-i18n="navDetails">Details</a>
+      <a href="#dress-code" data-i18n="navDress">Dress Code</a>
+      <a href="#directions" data-i18n="navDirections">Directions</a>
+      <a href="#registry" data-i18n="navRegistry">Registry</a>
+      <a href="#story" data-i18n="navStory">Our Story</a>
+      <a href="#faq" data-i18n="navFaq">FAQ</a>
       <a href="#rsvp">RSVP</a>
     </nav>
+    </div>
   </header>
 
   <main id="top">
 
     <!-- 1. Hero -->
     <section class="hero">
-      <img class="hero-photo" src="images/hero.jpg" alt="Hudson and Paola sitting together on a picnic blanket" fetchpriority="high">
+      <img class="hero-photo" src="images/hero.jpg" data-i18n-alt="altHero" alt="Hudson and Paola sitting together on a picnic blanket" fetchpriority="high">
       <div class="hero-text">
-        <p class="label">The wedding of</p>
+        <p class="label" data-i18n="weddingOf">The wedding of</p>
         <h1 class="script">Hudson <span class="amp">&amp;</span> Paola</h1>
         <div class="rule" aria-hidden="true"><span>&#10022;</span></div>
-        <p class="label">Saturday · August 21, 2027</p>
+        <p class="label" data-i18n="dateLong">Saturday · August 21, 2027</p>
         <p class="label small">Palos Verdes Estates, California</p>
       </div>
     </section>
 
     <!-- 2. Countdown -->
     <section class="countdown" aria-labelledby="countdown-title">
-      <h2 id="countdown-title" class="label">Counting down to forever</h2>
+      <h2 id="countdown-title" class="label" data-i18n="countdown">Counting down to forever</h2>
       <div class="countdown-grid" id="countdown">
-        <div><span class="num" data-unit="days">--</span><span class="unit">Days</span></div>
-        <div><span class="num" data-unit="hours">--</span><span class="unit">Hours</span></div>
-        <div><span class="num" data-unit="minutes">--</span><span class="unit">Minutes</span></div>
-        <div><span class="num" data-unit="seconds">--</span><span class="unit">Seconds</span></div>
+        <div><span class="num" data-unit="days">--</span><span class="unit" data-i18n="days">Days</span></div>
+        <div><span class="num" data-unit="hours">--</span><span class="unit" data-i18n="hours">Hours</span></div>
+        <div><span class="num" data-unit="minutes">--</span><span class="unit" data-i18n="minutes">Minutes</span></div>
+        <div><span class="num" data-unit="seconds">--</span><span class="unit" data-i18n="seconds">Seconds</span></div>
       </div>
-      <p class="countdown-done" hidden>Today's the day!</p>
+      <p class="countdown-done" data-i18n="todayIsTheDay" hidden>Today's the day!</p>
     </section>
 
     <!-- 3. Timeline -->
     <section id="timeline" class="section">
-      <h2 class="script">The Day</h2>
-      <p class="label">Saturday · August 21, 2027</p>
+      <h2 class="script" data-i18n="theDay">The Day</h2>
+      <p class="label" data-i18n="dateLong">Saturday · August 21, 2027</p>
       <ol class="timeline">
-        <li><span class="time">2:00 – 4:00 PM</span><span class="event label">Photos</span></li>
-        <li><span class="time">4:00 – 5:00 PM</span><span class="event label">Ceremony</span><span class="where">The Neighborhood Church</span></li>
-        <li><span class="time">5:00 – 6:00 PM</span><span class="event label">Cocktail Hour</span></li>
-        <li><span class="time">6:00 – 7:30 PM</span><span class="event label">Dinner</span></li>
-        <li><span class="time">7:30 – 9:00 PM</span><span class="event label">Dancing</span></li>
-        <li><span class="time">10:00 PM – TBD</span><span class="event label">After Party</span><span class="where">At the house</span></li>
+        <li><span class="time">2:00 – 4:00 PM</span><span class="event label" data-i18n="photos">Photos</span></li>
+        <li><span class="time">4:00 – 5:00 PM</span><span class="event label" data-i18n="ceremony">Ceremony</span><span class="where">The Neighborhood Church</span></li>
+        <li><span class="time">5:00 – 6:00 PM</span><span class="event label" data-i18n="cocktail">Cocktail Hour</span></li>
+        <li><span class="time">6:00 – 7:30 PM</span><span class="event label" data-i18n="dinner">Dinner</span></li>
+        <li><span class="time">7:30 – 9:00 PM</span><span class="event label" data-i18n="dancing">Dancing</span></li>
+        <li><span class="time" data-i18n="afterTime">10:00 PM – TBD</span><span class="event label" data-i18n="afterParty">After Party</span><span class="where" data-i18n="atHouse">At the house</span></li>
       </ol>
     </section>
 
     <!-- 4. Details -->
     <section id="details" class="section alt">
-      <h2 class="script">Details</h2>
+      <h2 class="script" data-i18n="details">Details</h2>
       <div class="cards">
         <article class="card">
-          <h3 class="label">Travel</h3>
-          <p>The closest airports are Los Angeles International (LAX) and Long Beach Airport (LGB). Both are about 30–45 minutes from the venue, depending on traffic. Rideshares like Uber and Lyft are easy to find at both, and there's plenty of parking at the venue if you'd rather drive.</p>
+          <h3 class="label" data-i18n="travel">Travel</h3>
+          <p data-i18n="travelText">The closest airports are Los Angeles International (LAX) and Long Beach Airport (LGB). Both are about 30–45 minutes from the venue, depending on traffic. Rideshares like Uber and Lyft are easy to find at both, and there's plenty of parking at the venue if you'd rather drive.</p>
         </article>
         <article class="card">
-          <h3 class="label">Welcome Party</h3>
+          <h3 class="label" data-i18n="welcomeParty">Welcome Party</h3>
           <!-- TODO: confirm whether there is a welcome party, plus time and place -->
-          <p>Details coming soon.</p>
+          <p data-i18n="comingSoon">Details coming soon.</p>
         </article>
       </div>
 
-      <h3 class="label hotels-title">Hotels</h3>
+      <h3 class="label hotels-title" data-i18n="hotels">Hotels</h3>
       <div class="hotels">
         <article class="card hotel">
-          <h4><a href="https://www.terranea.com" target="_blank" rel="noopener">Terranea Resort<span class="sr-only"> (opens in a new tab)</span></a></h4>
-          <p class="price" aria-label="Price: 5 out of 5">$$$$$</p>
-          <p>Luxury oceanfront resort on 102 acres in Rancho Palos Verdes, with a spa and ocean views.</p>
+          <h4><a href="https://www.terranea.com" target="_blank" rel="noopener">Terranea Resort<span class="sr-only" data-i18n="newTab"> (opens in a new tab)</span></a></h4>
+          <p class="price" aria-label="Price: 5 out of 5" data-i18n-aria="price5">$$$$$</p>
+          <p data-i18n="hotelTerranea">Luxury oceanfront resort on 102 acres in Rancho Palos Verdes, with a spa and ocean views.</p>
         </article>
         <article class="card hotel">
-          <h4><a href="https://www.hotelportofino.com" target="_blank" rel="noopener">The Portofino Hotel &amp; Marina<span class="sr-only"> (opens in a new tab)</span></a></h4>
-          <p class="price" aria-label="Price: 4 out of 5">$$$$</p>
-          <p>Boutique hotel on a private peninsula in Redondo Beach's King Harbor, with ocean and marina views.</p>
+          <h4><a href="https://www.hotelportofino.com" target="_blank" rel="noopener">The Portofino Hotel &amp; Marina<span class="sr-only" data-i18n="newTab"> (opens in a new tab)</span></a></h4>
+          <p class="price" aria-label="Price: 4 out of 5" data-i18n-aria="price4">$$$$</p>
+          <p data-i18n="hotelPortofino">Boutique hotel on a private peninsula in Redondo Beach's King Harbor, with ocean and marina views.</p>
         </article>
         <article class="card hotel">
-          <h4><a href="https://www.sonesta.com/hotels/ca12002-sonesta-redondo-beach-marina" target="_blank" rel="noopener">Sonesta Redondo Beach &amp; Marina<span class="sr-only"> (opens in a new tab)</span></a></h4>
-          <p class="price" aria-label="Price: 3 out of 5">$$$</p>
-          <p>Right by the harbor, under a mile from Redondo Beach Pier.</p>
+          <h4><a href="https://www.sonesta.com/hotels/ca12002-sonesta-redondo-beach-marina" target="_blank" rel="noopener">Sonesta Redondo Beach &amp; Marina<span class="sr-only" data-i18n="newTab"> (opens in a new tab)</span></a></h4>
+          <p class="price" aria-label="Price: 3 out of 5" data-i18n-aria="price3">$$$</p>
+          <p data-i18n="hotelSonesta">Right by the harbor, under a mile from Redondo Beach Pier.</p>
         </article>
         <article class="card hotel"> <!-- Links to Google Maps: the old palosverdesinn.com domain is now an unrelated gambling site, so never link it -->
-          <h4><a href="https://www.google.com/maps/search/?api=1&amp;query=Palos+Verdes+Inn+1700+S+Pacific+Coast+Hwy+Redondo+Beach+CA" target="_blank" rel="noopener">Palos Verdes Inn<span class="sr-only"> (opens in a new tab)</span></a></h4>
-          <p class="price" aria-label="Price: 2 out of 5">$$</p>
-          <p>The closest hotel to the Peninsula, a short drive to the church.</p>
+          <h4><a href="https://www.google.com/maps/search/?api=1&amp;query=Palos+Verdes+Inn+1700+S+Pacific+Coast+Hwy+Redondo+Beach+CA" target="_blank" rel="noopener">Palos Verdes Inn<span class="sr-only" data-i18n="newTab"> (opens in a new tab)</span></a></h4>
+          <p class="price" aria-label="Price: 2 out of 5" data-i18n-aria="price2">$$</p>
+          <p data-i18n="hotelPvInn">The closest hotel to the Peninsula, a short drive to the church.</p>
         </article>
         <article class="card hotel">
-          <h4><a href="https://www.redondoinn.com/" target="_blank" rel="noopener">Redondo Inn and Suites<span class="sr-only"> (opens in a new tab)</span></a></h4>
-          <p class="price" aria-label="Price: 1 out of 5">$</p>
-          <p>Budget-friendly, within walking distance of the beach and pier.</p>
+          <h4><a href="https://www.redondoinn.com/" target="_blank" rel="noopener">Redondo Inn and Suites<span class="sr-only" data-i18n="newTab"> (opens in a new tab)</span></a></h4>
+          <p class="price" aria-label="Price: 1 out of 5" data-i18n-aria="price1">$</p>
+          <p data-i18n="hotelRedondo">Budget-friendly, within walking distance of the beach and pier.</p>
         </article>
       </div>
-      <p class="note">Prices vary by date. Please check each hotel's website for current rates.</p>
+      <p class="note" data-i18n="pricesVary">Prices vary by date. Please check each hotel's website for current rates.</p>
     </section>
 
     <!-- 5. Dress code -->
     <section id="dress-code" class="section">
-      <h2 class="script">Dress Code</h2>
-      <p class="label big">Summer Formal</p>
-      <p>We'd love to see you in bright, cheerful summer colors.</p>
+      <h2 class="script" data-i18n="dressCode">Dress Code</h2>
+      <p class="label big" data-i18n="summerFormal">Summer Formal</p>
+      <p data-i18n="dressIntro">We'd love to see you in bright, cheerful summer colors.</p>
       <div class="attire">
         <div>
-          <h3 class="label">Gentlemen</h3>
-          <p>Suits, in light colors or classic shades</p>
+          <h3 class="label" data-i18n="gentlemen">Gentlemen</h3>
+          <p data-i18n="gentlemenText">Suits, in light colors or classic shades</p>
         </div>
         <div>
-          <h3 class="label">Ladies</h3>
-          <p>Dresses or elegant outfits in summer tones. <strong>We kindly ask that you avoid white, which is reserved for the bride.</strong></p>
+          <h3 class="label" data-i18n="ladies">Ladies</h3>
+          <p data-i18n="ladiesText">Dresses or elegant outfits in summer tones. <strong>We kindly ask that you avoid white, which is reserved for the bride.</strong></p>
         </div>
       </div>
-      <p class="note">Since we'll be by the ocean, bring a light layer for the evening breeze.</p>
+      <p class="note" data-i18n="layer">Since we'll be by the ocean, bring a light layer for the evening breeze.</p>
     </section>
 
     <!-- 6. Directions -->
     <section id="directions" class="section alt">
-      <h2 class="script">Directions</h2>
+      <h2 class="script" data-i18n="directions">Directions</h2>
       <figure class="venue-photo">
-        <img src="images/venue.jpg" alt="The Neighborhood Church on the cliffs of Palos Verdes Estates" width="1400" height="410" loading="lazy">
+        <img src="images/venue.jpg" data-i18n-alt="altVenue" alt="The Neighborhood Church on the cliffs of Palos Verdes Estates" width="1400" height="410" loading="lazy">
       </figure>
       <p class="label">The Neighborhood Church</p>
       <address>
         415 Paseo Del Mar<br>
         Palos Verdes Estates, CA 90274
       </address>
-      <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=The+Neighborhood+Church+415+Paseo+Del+Mar+Palos+Verdes+Estates+CA+90274" target="_blank" rel="noopener">Open in Maps</a>
+      <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=The+Neighborhood+Church+415+Paseo+Del+Mar+Palos+Verdes+Estates+CA+90274" target="_blank" rel="noopener" data-i18n="openMaps">Open in Maps</a>
     </section>
 
     <!-- 7. Registry -->
     <section id="registry" class="registry">
       <div class="registry-inner">
-        <h2 class="script">Registry</h2>
-        <p>Having you celebrate with us is such a blessing. God has blessed us with so many incredible family members and friends, and we are so thankful for every one of you. If you'd like to give a gift, our registry is linked below.</p>
+        <h2 class="script" data-i18n="registry">Registry</h2>
+        <p data-i18n="registryText">Having you celebrate with us is such a blessing. God has blessed us with so many incredible family members and friends, and we are so thankful for every one of you. If you'd like to give a gift, our registry is linked below.</p>
         <div class="registry-links">
-          <a class="button" href="https://www.zola.com/registry/paolaandhudson" target="_blank" rel="noopener">View our registry<span class="sr-only"> (opens in a new tab)</span></a>
-          <p class="registry-url">or visit <a href="https://www.zola.com/registry/paolaandhudson" target="_blank" rel="noopener">zola.com/registry/paolaandhudson<span class="sr-only"> (opens in a new tab)</span></a></p>
+          <a class="button" href="https://www.zola.com/registry/paolaandhudson" target="_blank" rel="noopener"><span data-i18n="viewRegistry">View our registry</span><span class="sr-only" data-i18n="newTab"> (opens in a new tab)</span></a>
+          <p class="registry-url"><span data-i18n="orVisit">or visit</span> <a href="https://www.zola.com/registry/paolaandhudson" target="_blank" rel="noopener">zola.com/registry/paolaandhudson<span class="sr-only" data-i18n="newTab"> (opens in a new tab)</span></a></p>
         </div>
       </div>
     </section>
 
     <!-- 8. Our story -->
     <section id="story" class="section alt">
-      <h2 class="script">Our Story</h2>
+      <h2 class="script" data-i18n="ourStory">Our Story</h2>
       <figure class="story-photo">
-        <img src="images/story.jpg" alt="Hudson and Paola smiling together at sunset" width="1313" height="946" loading="lazy">
+        <img src="images/story.jpg" data-i18n-alt="altStory" alt="Hudson and Paola smiling together at sunset" width="1313" height="946" loading="lazy">
       </figure>
       <div class="story-text">
-        <p class="story-lead">They say love at first sight is a cliché. For Hudson and Paola, it's simply how it happened.</p>
-        <p>In 2017, Paola had just moved from San Jose to Redondo Beach. Up the hill in Palos Verdes, Hudson was posing for a photographer friend who was taking pictures for his clothing brand. When those photos found their way to Paola, she thought he was cute, so she did what any brave seventeen-year-old would do: she sent him a message on Instagram. They met for the first time in a parking lot in Redondo Beach. It wasn't fancy, but it was the start of everything, and that parking lot is still special to them to this day.</p>
-        <p>They were just teenagers, and they grew up together from there. Paola went to UCSB, Hudson went to the University of Saint Katherine, and they cheered each other on all the way to graduation in 2025.</p>
-        <p>Somewhere along the way, ramen became their thing. For more than eight years, a bowl of ramen has been their go-to date, and they still haven't gotten tired of it.</p>
-        <p>The couple is happiest when they're doing something together: working out, going on runs, spending the day at the beach, or slowing down to color. They're different in plenty of ways. Paola is a total girl's girl, and Hudson is obsessed with the Celtics and just about any sport. But their favorite plans are always the ones that include each other.</p>
-        <p>Even with a language barrier between Hudson and her family, Paola has shown him all around her family's hometown in Mexico, and he has loved every minute of it.</p>
-        <p>Nobody makes them laugh like each other. Not a day goes by without one of them cracking the other up.</p>
-        <p>God is the foundation of their relationship, and their faith is the most important thing they share. They're beyond blessed to have their families, a support system that has always shown up for them, and the most beautiful friends. And through all of it, they've been each other's biggest support system.</p>
-        <p>On May 24, 2025, in San Jose, with a little help from Paola's sisters, Hudson asked Paola to marry him, and she said yes. They're still learning and growing every day, and the more they do, the more sure they are: they can't wait to spend the rest of their lives together.</p>
+        <p class="story-lead" data-i18n="story0">They say love at first sight is a cliché. For Hudson and Paola, it's simply how it happened.</p>
+        <p data-i18n="story1">In 2017, Paola had just moved from San Jose to Redondo Beach. Up the hill in Palos Verdes, Hudson was posing for a photographer friend who was taking pictures for his clothing brand. When those photos found their way to Paola, she thought he was cute, so she did what any brave seventeen-year-old would do: she sent him a message on Instagram. They met for the first time in a parking lot in Redondo Beach. It wasn't fancy, but it was the start of everything, and that parking lot is still special to them to this day.</p>
+        <p data-i18n="story2">They were just teenagers, and they grew up together from there. Paola went to UCSB, Hudson went to the University of Saint Katherine, and they cheered each other on all the way to graduation in 2025.</p>
+        <p data-i18n="story3">Somewhere along the way, ramen became their thing. For more than eight years, a bowl of ramen has been their go-to date, and they still haven't gotten tired of it.</p>
+        <p data-i18n="story4">The couple is happiest when they're doing something together: working out, going on runs, spending the day at the beach, or slowing down to color. They're different in plenty of ways. Paola is a total girl's girl, and Hudson is obsessed with the Celtics and just about any sport. But their favorite plans are always the ones that include each other.</p>
+        <p data-i18n="story5">Even with a language barrier between Hudson and her family, Paola has shown him all around her family's hometown in Mexico, and he has loved every minute of it.</p>
+        <p data-i18n="story6">Nobody makes them laugh like each other. Not a day goes by without one of them cracking the other up.</p>
+        <p data-i18n="story7">God is the foundation of their relationship, and their faith is the most important thing they share. They're beyond blessed to have their families, a support system that has always shown up for them, and the most beautiful friends. And through all of it, they've been each other's biggest support system.</p>
+        <p data-i18n="story8">On May 24, 2025, in San Jose, with a little help from Paola's sisters, Hudson asked Paola to marry him, and she said yes. They're still learning and growing every day, and the more they do, the more sure they are: they can't wait to spend the rest of their lives together.</p>
         <blockquote class="story-verse">
-          <p>Love is patient, love is kind. It does not envy, it does not boast, it is not proud. It does not dishonor others, it is not self-seeking, it is not easily angered, it keeps no record of wrongs. Love does not delight in evil but rejoices with the truth. It always protects, always trusts, always hopes, always perseveres.</p>
-          <cite>1 Corinthians 13:4&ndash;7</cite>
+          <p data-i18n="verse">Love is patient, love is kind. It does not envy, it does not boast, it is not proud. It does not dishonor others, it is not self-seeking, it is not easily angered, it keeps no record of wrongs. Love does not delight in evil but rejoices with the truth. It always protects, always trusts, always hopes, always perseveres.</p>
+          <cite data-i18n="verseRef">1 Corinthians 13:4&ndash;7</cite>
         </blockquote>
       </div>
     </section>
 
     <!-- 9. FAQ -->
     <section id="faq" class="section">
-      <h2 class="script">Questions</h2>
+      <h2 class="script" data-i18n="questions">Questions</h2>
       <div class="faq">
         <details>
-          <summary>Is there parking available?</summary>
-          <p>Yes! There are multiple parking lots at the venue, so there's plenty of room for everyone.</p>
+          <summary data-i18n="faqParkingQ">Is there parking available?</summary>
+          <p data-i18n="faqParkingA">Yes! There are multiple parking lots at the venue, so there's plenty of room for everyone.</p>
         </details>
         <details>
-          <summary>Can I bring a guest?</summary>
-          <p>Due to limited space, we're only able to accommodate the guests named on your invitation. Thank you for understanding!</p>
+          <summary data-i18n="faqGuestQ">Can I bring a guest?</summary>
+          <p data-i18n="faqGuestA">Due to limited space, we're only able to accommodate the guests named on your invitation. Thank you for understanding!</p>
         </details>
         <details>
-          <summary>What should I wear?</summary>
-          <p>Summer formal. Please see the <a href="#dress-code">Dress Code</a> section above for details.</p>
+          <summary data-i18n="faqWearQ">What should I wear?</summary>
+          <p data-i18n="faqWearA">Summer formal. Please see the <a href="#dress-code">Dress Code</a> section above for details.</p>
         </details>
       </div>
     </section>
@@ -228,37 +234,37 @@
     <!-- 10. RSVP -->
     <section id="rsvp" class="section alt">
       <h2 class="script">RSVP</h2>
-      <p class="label">Kindly respond by <span class="deadline">June 30, 2027</span></p>
+      <p class="label" data-i18n="respondBy">Kindly respond by <span class="deadline">June 30, 2027</span></p>
 
       <form id="rsvp-form" class="rsvp-form" novalidate>
         <div class="rsvp-card">
-          <label for="rsvp-name" class="label">Full name</label>
+          <label for="rsvp-name" class="label" data-i18n="fullName">Full name</label>
           <input id="rsvp-name" name="full_name" type="text" autocomplete="name" maxlength="100" required>
         </div>
 
         <fieldset class="rsvp-card">
-          <legend>Will you be attending our wedding on August 21, 2027?</legend>
+          <legend data-i18n="attendQ">Will you be attending our wedding on August 21, 2027?</legend>
           <div class="choices">
             <label class="choice">
               <input type="radio" name="attending" value="yes" required>
               <span class="choice-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.6 4.5c2.1 0 3.6 1.2 4.4 2.6.8-1.4 2.3-2.6 4.4-2.6 3.6 0 5.7 3.8 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>
               </span>
-              <span class="choice-text">Joyfully accepts</span>
+              <span class="choice-text" data-i18n="accepts">Joyfully accepts</span>
             </label>
             <label class="choice">
               <input type="radio" name="attending" value="no">
               <span class="choice-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
               </span>
-              <span class="choice-text">Regretfully declines</span>
+              <span class="choice-text" data-i18n="declines">Regretfully declines</span>
             </label>
           </div>
         </fieldset>
 
         <div class="rsvp-card">
-          <label for="rsvp-song" class="label">Song request <span class="optional">(optional)</span></label>
-          <input id="rsvp-song" name="song_request" type="text" maxlength="200" placeholder="What song will get you on the dance floor?">
+          <label for="rsvp-song" class="label" data-i18n="songRequest">Song request <span class="optional">(optional)</span></label>
+          <input id="rsvp-song" name="song_request" type="text" maxlength="200" data-i18n-placeholder="songPlaceholder" placeholder="What song will get you on the dance floor?">
         </div>
 
         <!-- Honeypot: never shown to people (hidden attribute + display: none,
@@ -269,26 +275,26 @@
           <input id="rsvp-website" name="website" type="text" tabindex="-1" autocomplete="off">
         </div>
 
-        <p class="plus-one">We've reserved a seat in your honor. Due to limited space, we're only able to accommodate the guests named on your invitation. Please RSVP individually for each guest. Thank you for understanding!</p>
+        <p class="plus-one" data-i18n="plusOne">We've reserved a seat in your honor. Due to limited space, we're only able to accommodate the guests named on your invitation. Please RSVP individually for each guest. Thank you for understanding!</p>
 
         <p class="rsvp-error" role="alert" hidden></p>
-        <button type="submit" class="button">Send RSVP</button>
+        <button type="submit" class="button" data-i18n="sendRsvp">Send RSVP</button>
       </form>
 
       <div class="rsvp-thanks" tabindex="-1" hidden>
-        <p class="script thanks-title">Thank you</p>
+        <p class="script thanks-title" data-i18n="thankYou">Thank you</p>
         <p class="thanks-message"></p>
       </div>
       <div class="add-calendar">
-        <p class="label">Add to calendar</p>
+        <p class="label" data-i18n="addCalendar">Add to calendar</p>
         <div class="add-calendar-buttons">
           <a class="cal-button" href="wedding.ics" download="Hudson-and-Paola-Wedding.ics">Apple / Outlook</a>
-          <a class="cal-button" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Hudson%20%26%20Paola%27s%20Wedding&amp;dates=20270821T230000Z%2F20270822T040000Z&amp;details=Ceremony%20at%204%3A00%20PM%20at%20The%20Neighborhood%20Church.%20Times%2C%20directions%2C%20dress%20code%2C%20and%20RSVP%3A%20https%3A%2F%2Fhudson-paola-wedding-website.vercel.app&amp;location=The%20Neighborhood%20Church%2C%20415%20Paseo%20Del%20Mar%2C%20Palos%20Verdes%20Estates%2C%20CA%2090274" target="_blank" rel="noopener">Google<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="cal-button" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Hudson%20%26%20Paola%27s%20Wedding&amp;dates=20270821T230000Z%2F20270822T040000Z&amp;details=Ceremony%20at%204%3A00%20PM%20at%20The%20Neighborhood%20Church.%20Times%2C%20directions%2C%20dress%20code%2C%20and%20RSVP%3A%20https%3A%2F%2Fhudson-paola-wedding-website.vercel.app&amp;location=The%20Neighborhood%20Church%2C%20415%20Paseo%20Del%20Mar%2C%20Palos%20Verdes%20Estates%2C%20CA%2090274" target="_blank" rel="noopener">Google<span class="sr-only" data-i18n="newTab"> (opens in a new tab)</span></a>
         </div>
       </div>
 
       <div class="contact-us">
-        <p>Feel free to contact us with any questions</p>
+        <p data-i18n="contactUs">Feel free to contact us with any questions</p>
         <p>Paola - <a href="tel:+13237407048">(323) 740-7048</a></p>
         <p>Hudson - <a href="tel:+13107015265">(310) 701-5265</a></p>
       </div>
@@ -297,26 +303,27 @@
     <!-- 11. Closing -->
     <section class="closing">
       <div class="rule" aria-hidden="true"><span>&#10022;</span></div>
-      <p class="script closing-line">We can't wait to celebrate with you</p>
-      <p class="label">August 21, 2027 · Palos Verdes Estates</p>
+      <p class="script closing-line" data-i18n="closing">We can't wait to celebrate with you</p>
+      <p class="label" data-i18n="closingDate">August 21, 2027 · Palos Verdes Estates</p>
       <p class="monogram large">H <span>&amp;</span> P</p>
     </section>
 
     <!-- 12. Scrapbook: our photos, taped in like beach snapshots -->
-    <section class="scrapbook" aria-label="Photos of us">
+    <section class="scrapbook" aria-label="Photos of us" data-i18n-aria="photosOfUs">
       <div class="scrapbook-photos">
-        <figure class="snap snap-kiss1"><img src="images/scrap-2.jpg" alt="Hudson and Paola kissing after the proposal, surrounded by flower petals" width="750" height="1000" loading="lazy"></figure>
-        <figure class="snap snap-ferris"><img src="images/scrap-3.jpg" alt="Hudson and Paola smiling together on a Ferris wheel" width="1000" height="666" loading="lazy"></figure>
-        <figure class="snap snap-lloyds"><img src="images/scrap-5.jpg" alt="Hudson and Paola outside a candy shop in Avalon, next to a giant sundae" width="1000" height="663" loading="lazy"></figure>
-        <figure class="snap snap-umbrella"><img src="images/scrap-6.jpg" alt="Hudson and Paola smiling at a sunny patio table under red umbrellas" width="1000" height="663" loading="lazy"></figure>
-        <figure class="snap snap-french"><img src="images/scrap-7.jpg" alt="Hudson and Paola bundled up on a city sidewalk under a French Quarter sign" width="750" height="1000" loading="lazy"></figure>
-        <figure class="snap snap-kiss2"><img src="images/scrap-4.jpg" alt="A closer view of Hudson and Paola's proposal kiss" width="666" height="1000" loading="lazy"></figure>
+        <figure class="snap snap-kiss1"><img src="images/scrap-2.jpg" data-i18n-alt="altScrap2" alt="Hudson and Paola kissing after the proposal, surrounded by flower petals" width="750" height="1000" loading="lazy"></figure>
+        <figure class="snap snap-ferris"><img src="images/scrap-3.jpg" data-i18n-alt="altScrap3" alt="Hudson and Paola smiling together on a Ferris wheel" width="1000" height="666" loading="lazy"></figure>
+        <figure class="snap snap-lloyds"><img src="images/scrap-5.jpg" data-i18n-alt="altScrap5" alt="Hudson and Paola outside a candy shop in Avalon, next to a giant sundae" width="1000" height="663" loading="lazy"></figure>
+        <figure class="snap snap-umbrella"><img src="images/scrap-6.jpg" data-i18n-alt="altScrap6" alt="Hudson and Paola smiling at a sunny patio table under red umbrellas" width="1000" height="663" loading="lazy"></figure>
+        <figure class="snap snap-french"><img src="images/scrap-7.jpg" data-i18n-alt="altScrap7" alt="Hudson and Paola bundled up on a city sidewalk under a French Quarter sign" width="750" height="1000" loading="lazy"></figure>
+        <figure class="snap snap-kiss2"><img src="images/scrap-4.jpg" data-i18n-alt="altScrap4" alt="A closer view of Hudson and Paola's proposal kiss" width="666" height="1000" loading="lazy"></figure>
       </div>
     </section>
 
   </main>
 
   <script src="config.js"></script>
+  <script src="i18n.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
