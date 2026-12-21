@@ -54,7 +54,7 @@
     hotelTerranea: "Resort de lujo frente al mar, en 102 acres en Rancho Palos Verdes, con spa y vista al océano.",
     hotelPortofino: "Hotel boutique en una península privada en King Harbor, Redondo Beach, con vista al océano y a la marina.",
     hotelSonesta: "Junto al puerto, a menos de una milla del muelle de Redondo Beach.",
-    hotelPvInn: "El hotel más cercano a la península, a unos minutos en carro de la iglesia.",
+    hotelPvInn: "Un hotel accesible al pie de la península, con alberca, a unos minutos en carro de la iglesia.",
     hotelRedondo: "Económico, a poca distancia caminando de la playa y el muelle.",
     pricesVary: "Los precios varían según la fecha. Consulten la página de cada hotel para ver las tarifas actuales.",
 
